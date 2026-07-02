@@ -1,28 +1,28 @@
 class FpgaIsv < Formula
   desc "Interactive Sim Viewer: config-driven graphical panel viewer for interactive-sim"
   homepage "https://github.com/DFiantWorks/interactive-sim-viewer"
-  version "0.1.0"
+  version "0.2.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/DFiantWorks/interactive-sim-viewer/releases/download/v0.1.0/fpga-isv-0.1.0-macos-arm64.tar.gz"
-      sha256 "8136f9449ec5b77cc5cbdc1928750f00e934302da221df621b00ba108d2eab17"
+      url "https://github.com/DFiantWorks/interactive-sim-viewer/releases/download/v0.2.0/fpga-isv-0.2.0-macos-arm64.tar.gz"
+      sha256 "5864718ffde854462e45c41248353829ecd948bf009bd9d7660b462194937058"
     end
     on_intel do
-      url "https://github.com/DFiantWorks/interactive-sim-viewer/releases/download/v0.1.0/fpga-isv-0.1.0-macos-x86_64.tar.gz"
-      sha256 "cf73250988ef23b5a130c7c5e5b082a41472cec5b7682396e556c27a01e5dc00"
+      url "https://github.com/DFiantWorks/interactive-sim-viewer/releases/download/v0.2.0/fpga-isv-0.2.0-macos-x86_64.tar.gz"
+      sha256 "f6fa14b495b79880386c6851498f86e45c55007283d4dfdd8285b215bef74e06"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/DFiantWorks/interactive-sim-viewer/releases/download/v0.1.0/fpga-isv-0.1.0-linux-arm64.tar.gz"
-      sha256 "1fe25b7b9df2ae9771f11f35617253709e5597f810989233baf72fd89265a774"
+      url "https://github.com/DFiantWorks/interactive-sim-viewer/releases/download/v0.2.0/fpga-isv-0.2.0-linux-arm64.tar.gz"
+      sha256 "fe3ea52463f41d3a9d32dfe1e88e5e2bd5d76642af5068fe862bc30dd8b70677"
     end
     on_intel do
-      url "https://github.com/DFiantWorks/interactive-sim-viewer/releases/download/v0.1.0/fpga-isv-0.1.0-linux-x86_64.tar.gz"
-      sha256 "a7a421095890fedd7d4aa8f887dd31508bc09bc013cf2445695402018080ec97"
+      url "https://github.com/DFiantWorks/interactive-sim-viewer/releases/download/v0.2.0/fpga-isv-0.2.0-linux-x86_64.tar.gz"
+      sha256 "782aa16a8d2271b9f766b1d23ad555056fb779eb40eaaa01c704c8a5a7b14afe"
     end
   end
 
